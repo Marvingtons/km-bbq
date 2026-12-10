@@ -101,8 +101,7 @@ export function About() {
             because something is off. See `.artwork-card` in globals.css.
 
             THE CAPTION IS PROVENANCE, NOT DECORATION. It credits the painted
-            mural on the dining room's back wall — the one visible along the
-            back of `interior.png` in the gallery — which this illustration is
+            mural on the dining room's back wall, which this illustration is
             after. It does not get reworded into something generic; without it
             the piece is an unattributed illustration on a restaurant's page,
             which is exactly the failure DIRECTION.md records against the old

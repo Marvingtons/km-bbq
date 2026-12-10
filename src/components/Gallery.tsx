@@ -36,6 +36,8 @@ interface GalleryItem {
   src: string;
   alt: string;
   caption: string;
+  /** Per-slide crop anchor for `object-cover`. Omit for the default (centre). */
+  objectPosition?: string;
 }
 
 /* THE AUDIT, RE-RUN against the two-value warm direction. Three tiles become
@@ -107,15 +109,16 @@ const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 5,
-    src: "/images/interior.png",
-    alt: "The KM.BBQ dining room: tables with built-in grills under chrome extraction ducts, with the painted mural along the back wall",
-    caption: "The room",
+    src: "/images/grill-raw-cuts.jpg",
+    alt: "Raw beef cuts on the table grill at KM.BBQ",
+    caption: "The good cuts",
+    objectPosition: "65% center",
   },
   {
     id: 6,
-    src: "/images/table.png",
-    alt: "Chrome extraction hoods over a table with a built-in charcoal grill",
-    caption: "Every table has a grill",
+    src: "/images/beef-tray.jpg",
+    alt: "Thin sliced beef in a tray, ready for the grill",
+    caption: "Sliced in house",
   },
 ];
 
@@ -353,6 +356,11 @@ export function Gallery() {
                   fill
                   sizes="(max-width: 1024px) 78vw, 720px"
                   className="object-cover"
+                  style={
+                    item.objectPosition
+                      ? { objectPosition: item.objectPosition }
+                      : undefined
+                  }
                   /* THE FIRST THREE TILES ARE NOT LAZY, and that is the fix for
                      "captions with no photographs".
 
