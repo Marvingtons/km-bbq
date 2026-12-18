@@ -80,7 +80,7 @@ interface GalleryItem {
                            Google Maps embed labelling the neighbours.
      outside               MOVED to Contact as wayfinding.
 
-   Six is still short of what the room deserves. The reshoot is NEEDS-ASSETS
+   Nine now, with the Dec 2026 batch. Still short of what the room deserves. The reshoot is NEEDS-ASSETS
    #3 and the strip takes more without a code change. */
 const GALLERY_ITEMS: GalleryItem[] = [
   {
@@ -119,6 +119,28 @@ const GALLERY_ITEMS: GalleryItem[] = [
     src: "/images/beef-tray.jpg",
     alt: "Thin sliced beef in a tray, ready for the grill",
     caption: "Sliced in house",
+  },
+  /* Three more from the owner, Dec 2026. Same strip, no code change (as
+     promised above). The fourth frame from that batch, a tray beside a
+     Sapporo bottle, is left out for the same reason as `drinks`: another
+     company's trade dress front and centre. */
+  {
+    id: 7,
+    src: "/images/grill-mid-cook.jpg",
+    alt: "Marbled beef and short rib cooking over live coals on the table grill at KM.BBQ",
+    caption: "Over the coals",
+  },
+  {
+    id: 8,
+    src: "/images/brisket-tray.jpg",
+    alt: "A tray of thinly sliced marbled beef brisket, ready for the grill",
+    caption: "Brisket, sliced thin",
+  },
+  {
+    id: 9,
+    src: "/images/cuts-on-plate.jpg",
+    alt: "Marbled beef cuts laid out on the grill plate at KM.BBQ",
+    caption: "On the plate",
   },
 ];
 
